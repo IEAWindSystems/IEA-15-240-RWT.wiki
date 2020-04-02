@@ -1,4 +1,4 @@
-# Frequently Asked Questions
+# Questions
 
 - [Is fatigue accounted for?](#is-fatigue-accounted-for)
 
