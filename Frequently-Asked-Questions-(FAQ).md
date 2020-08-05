@@ -1,3 +1,9 @@
+# Errata
+
+## Fixed-bottom report (https://www.nrel.gov/docs/fy20osti/75698.pdf)
+- Figure 3-3 is non-dimensional and should not have the '[m]' included
+- Table 5-1 entry for Nacelle total minus hub Iyy has an extra 0 in the end and should be 12,244,781 kg*m^2
+
 # Questions
 
 - [Is fatigue accounted for?](#is-fatigue-accounted-for)
