@@ -9,6 +9,7 @@
 - [Is fatigue accounted for?](#is-fatigue-accounted-for)
 - [Have you considered uprating?](#have-you-considered-uprating)
 - [Can the hub height be lowered?](#can-the-hub-height-be-lowered)
+- [Can I use BeamDyn?](#can-i-use-beamdyn)
 
 ## Is fatigue accounted for?
 
@@ -22,3 +23,8 @@ We do not have plans to uprate the turbine at this time.  We understand that hav
 ## Can the hub height be lowered?
 
 With a rotor radius of 120m, the hub height of 150m was chosen to have a very conservative blade tip to wave clearance.  We do not think there would be any major technical issues with reducing the hub height by 10m. This could have some positive effects for floating applications.  However, we would not reduce it beyond 140m, otherwise it will approach some worst case extreme wave heights.
+
+
+## Can I use BeamDyn?
+
+The OpenFAST model files are configured to use ElastoDyn by default.  To use BeamDyn, set `DT = 0.0005` and `CompElast = 2` in the FST-file.
