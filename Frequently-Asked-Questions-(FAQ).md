@@ -1,9 +1,3 @@
-# Errata
-
-## Fixed-bottom report (https://www.nrel.gov/docs/fy20osti/75698.pdf)
-- Figure 3-3 is non-dimensional and should not have the '[m]' included
-- Table 5-1 entry for Nacelle total minus hub Iyy has an extra 0 in the end and should be 12,244,781 kg*m^2
-
 # Questions
 
 - [Is fatigue accounted for?](#is-fatigue-accounted-for)
@@ -11,6 +5,7 @@
 - [Can the hub height be lowered?](#can-the-hub-height-be-lowered)
 - [Can I use BeamDyn?](#can-i-use-beamdyn)
 - [Is a 10m diameter too aggressive?](#is-a-10m-diameter-too-aggressive)
+- [Report errata](#report-errata)
 
 ## Is fatigue accounted for?
 
@@ -34,3 +29,10 @@ The OpenFAST model files are configured to use ElastoDyn by default.  To use Bea
 ## Is a 10m diameter too agressive?
 
 Current "XL monopiles" coming out of European factories are at about 8-8.5m in diameter.  The IEA Wind 10-MW reference turbine uses a 9m diameter monopile.  We were trying to aim for technology level that is both reasonable and also 5+ years out.  That is a tough line to walk and ultimately a judgment call was made in setting the max OD for the monopile and tower to be 10m. 
+
+
+## Report errata
+
+Fixed-bottom report (https://www.nrel.gov/docs/fy20osti/75698.pdf)
+- Figure 3-3 is non-dimensional and should not have the '[m]' included
+- Table 5-1 entry for Nacelle total minus hub Iyy has an extra 0 in the end and should be 12,244,781 kg*m^2
