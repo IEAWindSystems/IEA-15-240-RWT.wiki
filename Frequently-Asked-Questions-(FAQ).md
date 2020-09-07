@@ -33,7 +33,7 @@ Current "XL monopiles" coming out of European factories are at about 8-8.5m in d
 
 ## Report errata
 
-Fixed-bottom report (https://www.nrel.gov/docs/fy20osti/75698.pdf)
+Fixed-bottom [report](https://www.nrel.gov/docs/fy20osti/75698.pdf)
 - Figure 3-3 is non-dimensional and should not have the '[m]' included
 - Table 5-1 entry for Nacelle total minus hub Iyy has an extra 0 in the end and should be 12,244,781 kg*m^2
-- The Rotor Thrust in the middle plot of Figure 3-1 is the summary of all loads on the shaft ('RotThrust' output in OpenFAST which includes gravitational and inertial loads), and is not the pure aerodynamic thrust from which the Thrust Coef is defined in the bottom plot of Figure 3-1.  See this [https://wind.nrel.gov/forum/wind/viewtopic.php?f=4&t=508](thread) on the NREL Forums for more info.
+- The Rotor Thrust in the middle plot of Figure 3-1 is the summary of all loads on the shaft ('RotThrust' output in OpenFAST which includes gravitational and inertial loads), and is not the pure aerodynamic thrust from which the Thrust Coef is defined in the bottom plot of Figure 3-1.  See this [thread](https://wind.nrel.gov/forum/wind/viewtopic.php?f=4&t=508) on the NREL Forums for more info.
