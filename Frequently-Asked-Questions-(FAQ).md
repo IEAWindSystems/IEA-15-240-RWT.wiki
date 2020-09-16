@@ -15,7 +15,7 @@ The Orcina team has graciously implemented the reference turbine in OrcaFlex. It
 
 The model itself forms part of a standard OrcaFlex example which models the 15-MW RWT and makes use of NREL's ROSCO DLL. Also included with the example is a TurbSim bts-file, which has been imported to OrcaFlex. This makes use of a file named `145m_15mps.bts`, which we downloaded from the 15-MW RWT GitHub repository. Note, the file has been renamed to `wind.bts` as part of our range of example files. 
 
-If you or any of your colleagues are interested in viewing the example, and if you do not have access to an OrcaFlex license, it is possible to view it using the demo version of OrcaFlex. You can download that here: https://www.orcina.com/orcaflex/demo/. Note, the example uses a Python script, which acts a wrapper to the ROSCO DLL, so Python 3 is required to view (or run) the example simulation (.sim) file.  
+If you or any of your colleagues are interested in viewing the example, and if you do not have access to an OrcaFlex license, it is possible to view it using the demo version of OrcaFlex. You can download that [here](https://www.orcina.com/orcaflex/demo/). Note, the example uses a Python script, which acts a wrapper to the ROSCO DLL, so Python 3 is required to view (or run) the example simulation (.sim) file.  
 
 ## Is fatigue accounted for?
 
