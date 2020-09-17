@@ -11,11 +11,9 @@
 
 ## Is OrcaFlex supported?
 
-The Orcina team has graciously implemented the reference turbine in OrcaFlex. It is publically available at this [link](https://www.orcina.com/wp-content/uploads/examples/k/k03/K03%20Fixed-bottom%20offshore%20wind%20turbine.zip).  Their guidance is:
+The Orcina team have created a model of the 15MW reference turbine, using OrcaFlex. which is publicly available at this [link](https://www.orcina.com/wp-content/uploads/examples/k/k03/K03%20Fixed-bottom%20offshore%20wind%20turbine.zip). The included PDF document provides further details about the model itself, where the turbine controller is supported through a 64-bit version of NREL's ROSCO DLL. This is implemented through a Python external function which acts as a wrapper written in the "Bladed style".
 
-_The model itself forms part of a standard OrcaFlex example which models the 15-MW RWT and makes use of NREL's ROSCO DLL. Also included with the example is a TurbSim bts-file, which has been imported to OrcaFlex. This makes use of a file named `145m_15mps.bts`, which we downloaded from the 15-MW RWT GitHub repository. Note, the file has been renamed to `wind.bts` as part of our range of example files._
-
-_If you or any of your colleagues are interested in viewing the example, and if you do not have access to an OrcaFlex license, it is possible to view it using the demo version of OrcaFlex. You can download that [here](https://www.orcina.com/orcaflex/demo/). Note, the example uses a Python script, which acts a wrapper to the ROSCO DLL, so Python 3 is required to view (or run) the example simulation (.sim) file._
+It is possible to view this model without having access to an OrcaFlex license. This can be achieved by downloading the demo version of OrcaFlex, available [here](https://www.orcina.com/orcaflex/demo/). Note, as the example makes use of a Python script, Python 3 is required to view the example simulation (.sim) file. Further details about Python installation requirements, when using the Python interface to OrcaFlex, can be found [here](https://www.orcina.com/webhelp/OrcFxAPI/Default_Left.htm#StartTopic=html/Pythoninterface,Installation.htm%7CSkinName=Web%20Help).
 
 ## Is fatigue accounted for?
 
