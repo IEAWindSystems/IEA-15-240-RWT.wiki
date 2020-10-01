@@ -7,6 +7,7 @@
 - [Can I use BeamDyn?](#can-i-use-beamdyn)
 - [Is a 10m diameter too aggressive?](#is-a-10m-diameter-too-aggressive)
 - [Where can I find detailed blade properties?](#where-can-i-find-detailed-blade-properties)
+- [Are FEM or high-resolution CAD models of the blade available?](#are-fem-or-high-resolution-cad-models-of-the-blade-available)
 - [Report errata](#report-errata)
 
 ## Is OrcaFlex supported?
@@ -42,6 +43,11 @@ Current "XL monopiles" coming out of European factories are at about 8-8.5m in d
 ## Where can I find detailed blade properties?
 
 The detailed description of blade composite layer geometry, thicknesses, and material properties are in the “[Ontology](https://github.com/IEAWindTask37/IEA-15-240-RWT/tree/master/WT_Ontology)” files.  These files are compliant with our WindIO project.  The [documentation](https://windio.readthedocs.io/en/latest/) will be helpful to understanding coordinate reference systems along the curved blade.  If you are just interested in post-processed mass and elastic properties (6x6 matrices), then these [files](https://github.com/IEAWindTask37/IEA-15-240-RWT/tree/master/OpenFAST/IEA-15-240-RWT/VABS) may be the most helpful to you.
+
+
+## Are FEM or high-resolution CAD models of the blade available?
+
+We have a couple of ongoing efforts to create models of the blade that can support high-fidelity analysis.  This includes Ansys FEM models and CAD models of sufficient quality for CFD analysis.  These efforts are starting up in late 2020 and will go through extensive testing before being made publicly available here.
 
 
 ## Report errata
