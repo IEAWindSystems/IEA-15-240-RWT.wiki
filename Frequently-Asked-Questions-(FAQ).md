@@ -56,3 +56,7 @@ Fixed-bottom [report](https://www.nrel.gov/docs/fy20osti/75698.pdf)
 - Figure 3-3 is non-dimensional and should not have the '[m]' included
 - Table 5-1 entry for Nacelle total minus hub Iyy has an extra 0 in the end and should be 12,244,781 kg*m^2
 - The Rotor Thrust in the middle plot of Figure 3-1 is the summary of all loads on the shaft ('RotThrust' output in OpenFAST which includes gravitational and inertial loads), and is not the pure aerodynamic thrust from which the Thrust Coef is defined (‘RtAeroFxh’ output)in the bottom plot of Figure 3-1.  See this [thread](https://wind.nrel.gov/forum/wind/viewtopic.php?f=4&t=508) on the NREL Forums for more info.
+
+Floating [report](https://www.nrel.gov/docs/fy20osti/76773.pdf)
+- Table 4 entry (4,2) for (Roll,Sway) should be equal to entry (2,4) for (Sway,Roll) = 1.010E+08
+- On page 12, the density of salt water should be 1,025 kg/m^3, not 1,250 as written.
