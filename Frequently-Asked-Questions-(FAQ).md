@@ -6,6 +6,7 @@
 - [Can the hub height be lowered?](#can-the-hub-height-be-lowered)
 - [Can I use BeamDyn?](#can-i-use-beamdyn)
 - [Is a 10m diameter too aggressive?](#is-a-10m-diameter-too-aggressive)
+- [I get a different blade mass value than the report?](#i-get-a-different-blade-mass-value-than-the-report)
 - [Where can I find detailed blade properties?](#where-can-i-find-detailed-blade-properties)
 - [Are FEM or high-resolution CAD models of the blade available?](#are-fem-or-high-resolution-cad-models-of-the-blade-available)
 - [Report errata](#report-errata)
@@ -38,6 +39,11 @@ The OpenFAST model files are configured to use ElastoDyn by default.  To use Bea
 ## Is a 10m diameter too aggressive?
 
 Current "XL monopiles" coming out of European factories are at about 8-8.5m in diameter.  The IEA Wind 10-MW reference turbine uses a 9m diameter monopile.  We were trying to aim for technology level that is both reasonable and also 5+ years out.  That is a tough line to walk and ultimately a judgment call was made in setting the max OD for the monopile and tower to be 10m. 
+
+
+## I get a different blade mass value than the report?
+
+The composite material properties that were used initially in the blade design were borrowed from the older NREL 5-MW Reference Wind Turbine description.  These have been updated with more better estimates for modern blade production techniques in the wind turbine yaml-ontology file and also reflected in the sectional properties of the model input decks.  The biggest change is an increase in the carbon fiber density, resulting in heavier blades than the original report (65t vs 73t).  Ideally the blades would be re-optimized around these updated material properties, but that will have to wait until another time.
 
 
 ## Where can I find detailed blade properties?
