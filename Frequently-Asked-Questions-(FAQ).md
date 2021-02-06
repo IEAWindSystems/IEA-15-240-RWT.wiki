@@ -9,6 +9,7 @@
 - [I get a different blade mass value than the report?](#i-get-a-different-blade-mass-value-than-the-report)
 - [Where can I find detailed blade properties?](#where-can-i-find-detailed-blade-properties)
 - [Are FEM or high-resolution CAD models of the blade available?](#are-fem-or-high-resolution-cad-models-of-the-blade-available)
+- [The Class I average velocity and the metocean average velocity in the report do not match](#the-class-i-average-velocity-and-the-metocean-average-velocity-in-the-report-do-not-match)
 - [Report errata](#report-errata)
 
 ## Is OrcaFlex supported?
@@ -54,6 +55,11 @@ The detailed description of blade composite layer geometry, thicknesses, and mat
 ## Are FEM or high-resolution CAD models of the blade available?
 
 We have a couple of ongoing efforts to create models of the blade that can support high-fidelity analysis.  This includes Ansys FEM models and CAD models of sufficient quality for CFD analysis.  These efforts are starting up in late 2020 and will go through extensive testing before being made publicly available here.
+
+
+## The Class I average velocity and the metocean average velocity in the report do not match?
+
+A Class I site average velocity is defined as 10m/s, but the report describes a generic U.S. East Coast offshore site with an average velocity of 8.65m/s.  Which velocity was used for the AEP and loads calculations?  The answer is that the 8.65m/s site was only described to find the significant wave height and period.  Otherwise, the standard Class I conditions (10m/s average velocity) were applied to the AEP calculation.  The DLC loads simulations parameterized the wind speeds.
 
 
 ## Report errata
