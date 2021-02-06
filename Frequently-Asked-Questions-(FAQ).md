@@ -59,7 +59,7 @@ We have a couple of ongoing efforts to create models of the blade that can suppo
 
 ## The Class I average velocity and the metocean average velocity in the report do not match?
 
-A Class I site average velocity is defined as 10m/s, but the report describes a generic U.S. East Coast offshore site with an average velocity of 8.65m/s.  Which velocity was used for the AEP and loads calculations?  The answer is that the 8.65m/s site was only described to find the significant wave height and period.  Otherwise, the standard Class I conditions (10m/s average velocity) were applied to the AEP calculation.  The DLC loads simulations parameterized the wind speeds.
+A Class I site average velocity is defined as 10m/s, but the report describes a generic U.S. East Coast offshore site with an average velocity of 8.65m/s.  Which velocity was used for the AEP and loads calculations?  The answer is that the 8.65m/s site was only described to find the significant wave height and period.  Otherwise, the standard Class IB conditions (10m/s average velocity, Weibull shape parameter of 2) were applied to the AEP calculation.  The DLC loads simulations parameterized the wind speeds.
 
 
 ## Report errata
