@@ -44,7 +44,7 @@ Current "XL monopiles" coming out of European factories are at about 8-8.5m in d
 
 ## I get a different blade mass value than the report?
 
-The composite material properties that were used initially in the blade design were borrowed from the older NREL 5-MW Reference Wind Turbine description.  These have been updated with more better estimates for modern blade production techniques in the wind turbine yaml-ontology file and also reflected in the sectional properties of the model input decks.  The biggest change is an increase in the carbon fiber density, resulting in heavier blades than the original report (65t vs 73t).  Ideally the blades would be re-optimized around these updated material properties, but that will have to wait until another time.
+The composite material properties that were used initially in the blade design were borrowed from the older NREL 5-MW Reference Wind Turbine description.  These have been updated with better estimates for modern blade production techniques in the wind turbine yaml-ontology file and also reflected in the sectional properties of the model input decks.  The biggest change is an increase in the carbon fiber density, resulting in heavier blades than the original report (65t vs 73t).  Ideally the blades would be re-optimized around these updated material properties, but that will have to wait until another time.
 
 
 ## Where can I find detailed blade properties?
