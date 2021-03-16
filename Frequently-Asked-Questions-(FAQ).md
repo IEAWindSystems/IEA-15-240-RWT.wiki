@@ -6,6 +6,7 @@
 - [Can the hub height be lowered?](#can-the-hub-height-be-lowered)
 - [Can I use BeamDyn?](#can-i-use-beamdyn)
 - [Is a 10m diameter too aggressive?](#is-a-10m-diameter-too-aggressive)
+- [Is there additional soil or geo-tech data available?](#is-a-additional-soil-or-geo-tech-data-available)
 - [I get a different blade mass value than the report?](#i-get-a-different-blade-mass-value-than-the-report)
 - [Where can I find detailed blade properties?](#where-can-i-find-detailed-blade-properties)
 - [Are FEM or high-resolution CAD models of the blade available?](#are-fem-or-high-resolution-cad-models-of-the-blade-available)
@@ -40,6 +41,10 @@ The OpenFAST model files are configured to use ElastoDyn by default.  To use Bea
 ## Is a 10m diameter too aggressive?
 
 Current "XL monopiles" coming out of European factories are at about 8-8.5m in diameter.  The IEA Wind 10-MW reference turbine uses a 9m diameter monopile.  We were trying to aim for technology level that is both reasonable and also 5+ years out.  That is a tough line to walk and ultimately a judgment call was made in setting the max OD for the monopile and tower to be 10m. 
+
+
+## Is there additional soil or geo-tech data available?
+We have no additional geo-tech or soil information for the 15-MW reference monopile.  It is a reference turbine at a generic reference site, so there are no detailed p-y curves or other soil data.  If it helps, the intent was to design the 15-MW monopile for a generic site along the U.S. East Coast. Some users may have access to soil data from that region.
 
 
 ## I get a different blade mass value than the report?
