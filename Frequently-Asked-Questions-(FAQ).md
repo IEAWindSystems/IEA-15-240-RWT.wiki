@@ -8,6 +8,7 @@
 - [Is a 10m diameter too aggressive?](#is-a-10m-diameter-too-aggressive)
 - [Is there additional soil or geotech data available?](#is-a-additional-soil-or-geotech-data-available)
 - [I get a different blade mass value than the report?](#i-get-a-different-blade-mass-value-than-the-report)
+- [I get a different rated thrust value than the report?](#i-get-a-different-rated-thrust-value-than-the-report)
 - [Where can I find detailed blade properties?](#where-can-i-find-detailed-blade-properties)
 - [Are FEM or high-resolution CAD models of the blade available?](#are-fem-or-high-resolution-cad-models-of-the-blade-available)
 - [The Class I average velocity and the metocean average velocity in the report do not match](#the-class-i-average-velocity-and-the-metocean-average-velocity-in-the-report-do-not-match)
@@ -51,6 +52,11 @@ We have no additional geo-tech or soil information for the 15-MW reference monop
 ## I get a different blade mass value than the report?
 
 The composite material properties that were used initially in the blade design were borrowed from the older NREL 5-MW Reference Wind Turbine description.  These have been updated with better estimates for modern blade production techniques in the wind turbine yaml-ontology file and also reflected in the sectional properties of the model input decks.  The biggest change is an increase in the carbon fiber density, resulting in heavier blades than the original report (65t vs 73t).  Ideally the blades would be re-optimized around these updated material properties, but that will have to wait until another time.
+
+
+## I get a different rated thrust value than the report?
+
+In the monopile report, Figure 3-1b (Steady State Performance) shows a rated rotor thrust value of ~2,800 kN, but Table ES-2 states that the design C_T Design = 0.799, which corresponds to a rated rotor thrust of 2,483 kN.  Further simulation supports this lower value.  At this point we cannot retrace the steps that produced the ~2800kN value.
 
 
 ## Where can I find detailed blade properties?
