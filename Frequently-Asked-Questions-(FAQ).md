@@ -7,6 +7,7 @@
 - [Can I use BeamDyn?](#can-i-use-beamdyn)
 - [Is a 10m diameter too aggressive?](#is-a-10m-diameter-too-aggressive)
 - [Is there additional soil or geotech data available?](#is-a-additional-soil-or-geotech-data-available)
+- [What is the precise rotor diameter?](#what-is-the-precise-rotor-diameter)
 - [I get a different blade mass value than the report?](#i-get-a-different-blade-mass-value-than-the-report)
 - [I get a different rated thrust value than the report?](#i-get-a-different-rated-thrust-value-than-the-report)
 - [Where can I find detailed blade properties?](#where-can-i-find-detailed-blade-properties)
@@ -42,6 +43,11 @@ The OpenFAST model files are configured to use ElastoDyn by default.  To use Bea
 ## Is a 10m diameter too aggressive?
 
 Current "XL monopiles" coming out of European factories are at about 8-8.5m in diameter.  The IEA Wind 10-MW reference turbine uses a 9m diameter monopile.  We were trying to aim for technology level that is both reasonable and also 5+ years out.  That is a tough line to walk and ultimately a judgment call was made in setting the max OD for the monopile and tower to be 10m. 
+
+
+## What is the precise rotor diameter?
+
+There was an inconsistency in the stated hub diameter in the original report, YAML-definition, and WISDEM files (7.94m) versus the hub diameter in the OpenFAST and HAWC2 files (3.0m).  This was due to a late design change to better accommodate the blade root chord/diameter size that did not fully propagate to all input files.  With the hub diameter at 7.94m and the blade unchanged at 117.15m in length (arc length measurement that includes the prebend), the precise rotor diameter is 242.24m.  This is also called out in [Issue #51](https://github.com/IEAWindTask37/IEA-15-240-RWT/issues/51).
 
 
 ## Is there additional soil or geotech data available?
