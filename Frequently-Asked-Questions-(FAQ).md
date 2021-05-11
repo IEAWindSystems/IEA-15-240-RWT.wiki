@@ -13,6 +13,7 @@
 - [Where can I find detailed blade properties?](#where-can-i-find-detailed-blade-properties)
 - [Are FEM or high-resolution CAD models of the blade available?](#are-fem-or-high-resolution-cad-models-of-the-blade-available)
 - [The Class I average velocity and the metocean average velocity in the report do not match](#the-class-i-average-velocity-and-the-metocean-average-velocity-in-the-report-do-not-match)
+- [Why am I seeing floating tower resonance?](#why-am-i-seeing-floating-tower-resonance)
 - [Report errata](#report-errata)
 
 ## Is OrcaFlex supported?
@@ -80,12 +81,18 @@ We have a couple of ongoing efforts to create models of the blade that can suppo
 A Class I site average velocity is defined as 10m/s, but the report describes a generic U.S. East Coast offshore site with an average velocity of 8.65m/s.  Which velocity was used for the AEP and loads calculations?  The answer is that the 8.65m/s site was only described to find the significant wave height and period.  Otherwise, the standard Class IB conditions (10m/s average velocity, Weibull shape parameter of 2) were applied to the AEP calculation.  The DLC loads simulations parameterized the wind speeds.
 
 
+## Why am I seeing floating tower resonance?
+
+The tower designed for the UMaine Volturn-S semisubmersible reported a first natural frequency around 0.5Hz, which kept it safely away from rotor 3P excitation.  The set of modeling tools used to estimate that frequency and drive the tower design was found to have in error.  In simulation in both OpenFAST and HAWC2, the first natural frequency of the floating tower is closer to 0.4Hz, which leads to some resonance excitation from the blade 3P mode.  For now, this is a known issue.  Future design updates will address this shortcoming.
+
+
 ## Report errata
 
 Fixed-bottom [report](https://www.nrel.gov/docs/fy20osti/75698.pdf)
 - Figure 3-3 is non-dimensional and should not have the '[m]' included
 - Table 5-1 entry for Nacelle total minus hub Iyy has an extra 0 in the end and should be 12,244,781 kg*m^2
 - The Rotor Thrust in the middle plot of Figure 3-1 is the summary of all loads on the shaft ('RotThrust' output in OpenFAST which includes gravitational and inertial loads), and is not the pure aerodynamic thrust from which the Thrust Coef is defined (‘RtAeroFxh’ output)in the bottom plot of Figure 3-1.  See this [thread](https://wind.nrel.gov/forum/wind/viewtopic.php?f=4&t=508) on the NREL Forums for more info.
+- In Figure 5-4b, the legend descriptions for items 7 and 8 should be swapped
 
 Floating [report](https://www.nrel.gov/docs/fy20osti/76773.pdf)
 - Table 4 entry (4,2) for (Roll,Sway) should be equal to entry (2,4) for (Sway,Roll) = 1.010E+08
