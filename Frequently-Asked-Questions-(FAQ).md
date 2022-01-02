@@ -18,7 +18,7 @@
 
 ## Is OrcaFlex supported?
 
-The Orcina team have created a model of the 15MW reference turbine, using OrcaFlex, which is publicly available at this [link](https://www.orcina.com/wp-content/uploads/examples/k/k03/K03%20Fixed-bottom%20offshore%20wind%20turbine.zip). The included PDF document provides further details about the model itself, where the turbine controller is supported through a 64-bit version of NREL's ROSCO DLL. This is implemented through a Python external function which acts as a wrapper written in the "Bladed style".
+The Orcina team have created a model of the first revision (v1.0) of the 15MW reference turbine atop the Volturn US-S platform, using OrcaFlex, which is publicly available at this [link](https://www.orcina.com/resources/examples/?key=k) - see the example named 'K03 15MW semi-sub FOWT'. The included PDF document provides further details about the model itself, where the turbine controller is supported through a 64-bit version of NREL's ROSCO DLL. This is implemented through a Python external function which acts as a wrapper written in the "Bladed style".
 
 It is possible to view this model without having access to an OrcaFlex license. This can be achieved by downloading the demo version of OrcaFlex, available [here](https://www.orcina.com/orcaflex/demo/). Note, as the example makes use of a Python script, Python 3 is required to view the example simulation (.sim) file. Further details about Python installation requirements, when using the Python interface to OrcaFlex, can be found [here](https://www.orcina.com/webhelp/OrcFxAPI/Redirector.htm?Pythoninterface,Installation.htm).
 
