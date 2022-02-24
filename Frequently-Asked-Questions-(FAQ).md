@@ -1,5 +1,6 @@
 # Questions
 
+- [Is Bladed supported?](#is-bladed-supported)
 - [Is OrcaFlex supported?](#is-orcaflex-supported)
 - [Is fatigue accounted for?](#is-fatigue-accounted-for)
 - [Have you considered uprating?](#have-you-considered-uprating)
@@ -16,9 +17,13 @@
 - [Why am I seeing floating tower resonance?](#why-am-i-seeing-floating-tower-resonance)
 - [Report errata](#report-errata)
 
+## Is Bladed supported?
+
+The DNV-GL Blded team have created a model of the first revision (v1.0) of the fixed-bottom 15-MW reference turbine [here](https://renewableenergysoftwareportal.dnv.com/KnowledgeBase/Details?productID=1&knowledgeBaseID=212&category=Demo%20models&SearchRawUrl=%2FKnowledgeBase%2FSearch%3FproductID%3D1%26category%3DDemo%2520models).
+
 ## Is OrcaFlex supported?
 
-The Orcina team have created a model of the first revision (v1.0) of the 15MW reference turbine atop the Volturn US-S platform, using OrcaFlex, which is publicly available at this [link](https://www.orcina.com/resources/examples/?key=k) - see the example named 'K03 15MW semi-sub FOWT'. The included PDF document provides further details about the model itself, where the turbine controller is supported through a 64-bit version of NREL's ROSCO DLL. This is implemented through a Python external function which acts as a wrapper written in the "Bladed style".
+The Orcina team have created a model of the first revision (v1.0) of the 15-MW reference turbine atop the Volturn US-S platform, using OrcaFlex, which is publicly available at this [link](https://www.orcina.com/resources/examples/?key=k) - see the example named 'K03 15MW semi-sub FOWT'. The included PDF document provides further details about the model itself, where the turbine controller is supported through a 64-bit version of NREL's ROSCO DLL. This is implemented through a Python external function which acts as a wrapper written in the "Bladed style".
 
 It is possible to view this model without having access to an OrcaFlex license. This can be achieved by downloading the demo version of OrcaFlex, available [here](https://www.orcina.com/orcaflex/demo/). Note, as the example makes use of a Python script, Python 3 is required to view the example simulation (.sim) file. Further details about Python installation requirements, when using the Python interface to OrcaFlex, can be found [here](https://www.orcina.com/webhelp/OrcFxAPI/Redirector.htm?Pythoninterface,Installation.htm).
 
