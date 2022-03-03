@@ -19,7 +19,11 @@
 
 ## Is Bladed supported?
 
-The DNV-GL Blded team have created a model of the first revision (v1.0) of the fixed-bottom 15-MW reference turbine [here](https://renewableenergysoftwareportal.dnv.com/KnowledgeBase/Details?productID=1&knowledgeBaseID=212&category=Demo%20models&SearchRawUrl=%2FKnowledgeBase%2FSearch%3FproductID%3D1%26category%3DDemo%2520models).
+The DNV team have created a Bladed model of the first revision (v1.0) of the fixed-bottom 15-MW reference turbine[here](https://renewableenergysoftwareportal.dnv.com/KnowledgeBase/Details?productID=1&knowledgeBaseID=212&category=Demo%20models&SearchRawUrl=%2FKnowledgeBase%2FSearch%3FproductID%3D1%26category%3DDemo%2520models).
+
+The model was defined based on the IEA Task 37 report, as well as data from the OpenFAST and HAWC2 models. The ROSCO controller parameters were re-tuned to work with the Bladed model, and a compiled copy of the ROSCO 32-bit controller v2.3.0 is provided for convenience.
+ 
+The download package includes the Bladed model, a verification report, and instructions for use. Note that you need a Bladed license (4.11 or later) to open and run the model.
 
 ## Is OrcaFlex supported?
 
