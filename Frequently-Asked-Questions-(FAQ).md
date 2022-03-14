@@ -72,7 +72,7 @@ The composite material properties that were used initially in the blade design w
 
 ## I get a different rated thrust value than the report?
 
-In the monopile report, Figure 3-1b (Steady State Performance) shows a rated rotor thrust value of ~2,800 kN, but Table ES-2 states that the design C_T Design = 0.799, which corresponds to a rated rotor thrust of 2,483 kN.  Further simulation supports this lower value.  At this point we cannot retrace the steps that produced the ~2800kN value.
+In the monopile report, Figure 3-1b (Steady State Performance) shows a rated rotor thrust value of ~2,800 kN, but Table ES-2 states that the design C_T Design = 0.799, which corresponds to a rated rotor thrust of 2,483 kN.  Further simulation supported this lower value and is captured in the Excel tabular data.  The higher thrust value is considered a report error.
 
 
 ## Where can I find detailed blade properties?
@@ -98,6 +98,7 @@ The tower designed for the UMaine Volturn-S semisubmersible reported a first nat
 ## Report errata
 
 Fixed-bottom [report](https://www.nrel.gov/docs/fy20osti/75698.pdf)
+- Figure 3-1b (Steady State Performance) shows a rated rotor thrust value of ~2,800 kN, but the correct value should be 2,483 kN as reflected in Table ES-2 (C_T Design = 0.799).
 - Figure 3-3 is non-dimensional and should not have the '[m]' included
 - Table 5-1 entry for Nacelle total minus hub Iyy has an extra 0 in the end and should be 12,244,781 kg*m^2
 - The Rotor Thrust in the middle plot of Figure 3-1 is the summary of all loads on the shaft ('RotThrust' output in OpenFAST which includes gravitational and inertial loads), and is not the pure aerodynamic thrust from which the Thrust Coef is defined (‘RtAeroFxh’ output)in the bottom plot of Figure 3-1.  See this [thread](https://wind.nrel.gov/forum/wind/viewtopic.php?f=4&t=508) on the NREL Forums for more info.
