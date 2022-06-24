@@ -15,6 +15,7 @@
 - [Are FEM or high-resolution CAD models of the blade available?](#are-fem-or-high-resolution-cad-models-of-the-blade-available)
 - [The Class I average velocity and the metocean average velocity in the report do not match](#the-class-i-average-velocity-and-the-metocean-average-velocity-in-the-report-do-not-match)
 - [Why am I seeing floating tower resonance?](#why-am-i-seeing-floating-tower-resonance)
+- [Are the CFRP properties wrong?](#are-the-cfrp-properties-wrong)
 - [Report errata](#report-errata)
 
 ## Is Bladed supported?
@@ -93,6 +94,12 @@ A Class I site average velocity is defined as 10m/s, but the report describes a 
 ## Why am I seeing floating tower resonance?
 
 The tower designed for the UMaine Volturn-S semisubmersible reported a first natural frequency around 0.5Hz, which kept it safely away from rotor 3P excitation.  The set of modeling tools used to estimate that frequency and drive the tower design was found to have in error.  In simulation in both OpenFAST and HAWC2, the first natural frequency of the floating tower is closer to 0.4Hz, which leads to some resonance excitation from the blade 3P mode.  For now, this is a known issue.  Future design updates will address this shortcoming.
+
+
+## Are the CFRP properties wrong?
+
+The properties of the carbon fiber laminate adopted in the spar caps of the blades of the IEA15 RWT are unrealistic. The density of the laminate is too low, resulting in unrealistically low fiber volume and weight fractions, and low bill of material (BOM) costs. Also, modern blades do not adopt infused CFRP, rather prepreg or pultruded CFRP. The source of the error comes from Table 5 in this [report](https://energy.sandia.gov/wp-content/gallery/uploads/dlm_uploads/1418129.pdf). The error is also present in the BOM of the SNL 100 design in Table 27 of the [report](https://www.nrel.gov/docs/fy19osti/73585.pdf) about the blade cost model in WISDEM.
+New [CFRP props](https://github.com/NREL/BAR_Designs/blob/3a5a730a3ae965054e7f06549a8eb47caf6a728a/BAR_USC/BAR_USC.yaml#L818) specified within the Big Adaptive Rotor project will be adopted in the next RWT design. 
 
 
 ## Report errata
