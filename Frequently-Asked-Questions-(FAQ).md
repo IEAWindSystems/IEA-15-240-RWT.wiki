@@ -16,6 +16,7 @@
 - [The Class I average velocity and the metocean average velocity in the report do not match](#the-class-i-average-velocity-and-the-metocean-average-velocity-in-the-report-do-not-match)
 - [Why am I seeing floating tower resonance?](#why-am-i-seeing-floating-tower-resonance)
 - [Are the CFRP properties wrong?](#are-the-cfrp-properties-wrong)
+- [What are the values of structural damping?](#what-are-the-values-of-structural-damping)
 - [Report errata](#report-errata)
 
 ## Is Bladed supported?
@@ -100,6 +101,23 @@ The tower designed for the UMaine Volturn-S semisubmersible reported a first nat
 
 The properties of the carbon fiber laminate adopted in the spar caps of the blades of the IEA15 RWT are unrealistic. The density of the laminate is too low, resulting in unrealistically low fiber volume and weight fractions, and low bill of material (BOM) costs. Also, modern blades do not adopt infused CFRP, rather prepreg or pultruded CFRP. The source of the error comes from Table 5 in this [report](https://energy.sandia.gov/wp-content/gallery/uploads/dlm_uploads/1418129.pdf). The error is also present in the BOM of the SNL 100 design in Table 27 of the [report](https://www.nrel.gov/docs/fy19osti/73585.pdf) about the blade cost model in WISDEM.
 New [CFRP props](https://github.com/NREL/BAR_Designs/blob/3a5a730a3ae965054e7f06549a8eb47caf6a728a/BAR_USC/BAR_USC.yaml#L818) specified within the Big Adaptive Rotor project will be adopted in the next RWT design. 
+
+
+## What are the values of structural damping?
+There was some confusion/bug in the past about these values. The models on GitHub now use log-dec structural damping of 3% in flap and edge and 6.787 % in torsion. This leads to damping ratios of 0.48% in flap and edge, and 1% in torsion. Lab tests of much smaller blades and some industrial collaborations suggest that these values might be still a little high, but not crazy. Note that BeamDyn uses Rayleigh damping, which is computed like this
+
+```
+import numpy as np
+delta = np.array([0.03, 0.03, 0.06787]) # logarithmic decrement, natural log of the ratio of the amplitudes of any two successive peaks. 3% flap and edge, 6% torsion
+zeta = 1. / np.sqrt(1.+(2.*np.pi / delta)**2.) # damping ratio,  dimensionless measure describing how oscillations in a system decay after a disturbance
+omega = np.array([0.508286, 0.694685, 4.084712])*2*np.pi # Frequency (rad/s), flap/edge/torsion
+mu1 = 2*zeta[0]/omega[0]
+mu2 = 2*zeta[1]/omega[1]
+mu3 = 2*zeta[2]/omega[2]
+mu = np.array([mu1, mu2, mu3, mu2, mu1, mu3])
+``` 
+
+A journal paper describing aeroelastic studies on the IEA15 (and other turbines) is in preparation and should become available before the end of 2022.
 
 
 ## Report errata
