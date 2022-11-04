@@ -18,7 +18,7 @@
 - [Are the CFRP properties wrong?](#are-the-cfrp-properties-wrong)
 - [What are the values of structural damping?](#what-are-the-values-of-structural-damping)
 - [Is it me or do the nacelle mass properties seem inconsistent?](#is-it-me-or-do-the-nacelle-mass-properties-seem-inconsistent)
-- [Why do the simulated VolturnUS-S properties differ from the report?](why-do-the-simulated-volturnus-s-properties-differ-from-the-report)
+- [Why do the simulated VolturnUS-S properties differ from the report?](#why-do-the-simulated-volturnus-s-properties-differ-from-the-report)
 - [Report errata](#report-errata)
 
 ## Is Bladed supported?
