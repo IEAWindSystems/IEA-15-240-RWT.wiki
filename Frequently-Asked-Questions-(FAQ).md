@@ -23,11 +23,11 @@
 
 ## Is Bladed supported?
 
-The DNV team have created a Bladed model of the first revision (v1.0) of the fixed-bottom 15-MW reference turbine [here](https://renewableenergysoftwareportal.dnv.com/KnowledgeBase/Details?productID=1&knowledgeBaseID=212&category=Demo%20models&SearchRawUrl=%2FKnowledgeBase%2FSearch%3FproductID%3D1%26category%3DDemo%2520models).
+The DNV team have created Bladed models of v1.0 and v1.1 of the fixed-bottom 15-MW reference turbine [here](https://renewableenergysoftwareportal.dnv.com/KnowledgeBase/Details?productID=1&knowledgeBaseID=212). There is also a model on the VolturnUS-S floating platform [here](https://renewableenergysoftwareportal.dnv.com/KnowledgeBase/Details?productID=1&knowledgeBaseID=257).
 
 The model was defined based on the IEA Task 37 report, as well as data from the OpenFAST and HAWC2 models. The ROSCO controller parameters were re-tuned to work with the Bladed model, and a compiled copy of the ROSCO 32-bit controller v2.3.0 is provided for convenience.
  
-The download package includes the Bladed model, a verification report, and instructions for use. Note that you need a Bladed license (4.11 or later) to open and run the model.
+The download package includes the Bladed model, a verification report, and instructions for use. 
 
 ## Is OrcaFlex supported?
 
@@ -108,7 +108,9 @@ New [CFRP props](https://github.com/NREL/BAR_Designs/blob/3a5a730a3ae965054e7f06
 
 ## What are the values of structural damping?
 
-There was some confusion/bug in the past about these values. The models on GitHub now use log-dec structural damping of 3% in flap and edge and 6.787 % in torsion. This leads to damping ratios of 0.48% in flap and edge, and 1% in torsion. Lab tests of much smaller blades and some industrial collaborations suggest that these values might be still a little high, but not crazy. Note that BeamDyn uses Rayleigh damping, which is computed like this:
+There was some confusion/bug in the past about these values. For the tower, there is significant uncertainty about how to ascertain the true value as it is usually estimated experimentally.  We understand 0.32% to be a realistic number for towers, and that is the value used in the monopile model, but that value causes numerical instabilities for the floating model.  We therefore use 1.0% damping for the floating tower.
+
+For the blades, the models on GitHub now use log-dec structural damping of 3% in flap and edge and 6.787 % in torsion. This leads to damping ratios of 0.48% in flap and edge, and 1% in torsion. Lab tests of much smaller blades and some industrial collaborations suggest that these values might be still a little high, but not crazy. Note that BeamDyn uses Rayleigh damping, which is computed like this:
 
 ```
 import numpy as np
@@ -121,7 +123,7 @@ mu3 = 2*zeta[2]/omega[2]
 mu = np.array([mu1, mu2, mu3, mu2, mu1, mu3])
 ``` 
 
-A journal paper describing aeroelastic studies on the IEA15 (and other turbines) is in preparation and should become available before the end of 2022.
+A journal paper describing aeroelastic studies on the IEA15 (and other turbines) is in preparation.
 
 
 ## Is it me or do the nacelle mass properties seem inconsistent?
