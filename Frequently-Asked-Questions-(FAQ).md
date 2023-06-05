@@ -139,6 +139,7 @@ If you are using WISDEM or OpenFAST, currently neither model support structural 
 ## Report errata
 
 Fixed-bottom [report](https://www.nrel.gov/docs/fy20osti/75698.pdf)
+- Table 1-1 has a space-character printed instead of decimal for "Design Tip Speed Ratio".  The correct values are 7.5 and 9.0
 - Figure 3-1b (Steady State Performance) shows a rated rotor thrust value of ~2,800 kN, but the correct value should be 2,483 kN as reflected in Table ES-2 (C_T Design = 0.799).
 - Figure 3-3 is non-dimensional and should not have the '[m]' included
 - Table 5-1 is inaccurate and updated in the tabular Excel documentation
