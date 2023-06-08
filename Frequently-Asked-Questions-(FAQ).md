@@ -19,6 +19,7 @@
 - [What are the values of structural damping?](#what-are-the-values-of-structural-damping)
 - [Is it me or do the nacelle mass properties seem inconsistent?](#is-it-me-or-do-the-nacelle-mass-properties-seem-inconsistent)
 - [Why do the simulated VolturnUS-S properties differ from the report?](#why-do-the-simulated-volturnus-s-properties-differ-from-the-report)
+- [Why are the tower properties for the monopile model a little jumpy?](#why-are-the-tower-properties-for-the-monopile-model-a-little-jumpy)
 - [Report errata](#report-errata)
 
 ## Is Bladed supported?
@@ -134,6 +135,12 @@ The original report and model files had a number of inconsistencies that were cl
 ## Why do the simulated VolturnUS-S properties differ from the report?
 
 If you are using WISDEM or OpenFAST, currently neither model support structural members with rectangular cross sections, which are found on the VolturnUS-S. Therefore, the models do not perfectly capture the original design intent.  If the geometry isn't the same as the original report, then the center of mass, displacement, and other properties will also be off.  The values used in the OpenFAST model for ballast are those necessary to obtain equilibrium with an imperfect geometry.  At the same time, the original design did not include details on the internal structure or scantling of the VolturnUS-S, so as we fill in that detail over time, some of the properties may eventually deviate from the published values.
+
+
+## Why are the tower properties for the monopile model a little jumpy?
+
+The thickness in the tower models are piecewise constant to reflect manufacturing with rolled steel plates stacked on top of one another. 
+ Also, there is a discrete jump in the thickness from 15.000 to 15.001 m in the original tower design, but in the yaml and in OpenFAST/HAWC2, the "tower" body is modeled from 15m upwards. To prevent these models having a discrete jump in thickness in the bottom part of the tower, the properties at the base are changed slightly. Please see this [Issue](https://github.com/IEAWindTask37/IEA-15-240-RWT/issues/147) and [Pull Request](https://github.com/IEAWindTask37/IEA-15-240-RWT/pull/149) for more details.
 
 
 ## Report errata
