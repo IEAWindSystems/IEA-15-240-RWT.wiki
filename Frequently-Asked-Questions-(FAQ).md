@@ -152,6 +152,7 @@ Fixed-bottom [report](https://www.nrel.gov/docs/fy20osti/75698.pdf)
 - Table 5-1 is inaccurate and updated in the tabular Excel documentation
 - The Rotor Thrust in the middle plot of Figure 3-1 is the summary of all loads on the shaft ('RotThrust' output in OpenFAST which includes gravitational and inertial loads), and is not the pure aerodynamic thrust from which the Thrust Coef is defined (‘RtAeroFxh’ output)in the bottom plot of Figure 3-1.  See this [thread](https://wind.nrel.gov/forum/wind/viewtopic.php?f=4&t=508) on the NREL Forums for more info.
 - In Figure 5-4b, the legend descriptions for items 7 and 8 should be swapped
+- In Table 5-4, the line entry for "RMS line voltage" should be "RMS phase voltage"
 
 Floating [report](https://www.nrel.gov/docs/fy20osti/76773.pdf)
 - Table 4 entry (4,2) for (Roll,Sway) should be equal to entry (2,4) for (Sway,Roll) = 1.010E+08
