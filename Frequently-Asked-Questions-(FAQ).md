@@ -20,6 +20,7 @@
 - [Is it me or do the nacelle mass properties seem inconsistent?](#is-it-me-or-do-the-nacelle-mass-properties-seem-inconsistent)
 - [Why do the simulated VolturnUS-S properties differ from the report?](#why-do-the-simulated-volturnus-s-properties-differ-from-the-report)
 - [Why are the tower properties for the monopile model a little jumpy?](#why-are-the-tower-properties-for-the-monopile-model-a-little-jumpy)
+- [Does the monopile diameter-to-thickness ratio seems unrealistic?](#does-the-monopile-diameter-to-thickness-ratio-seems-unrealistic)
 - [Report errata](#report-errata)
 
 ## Is Bladed supported?
@@ -141,6 +142,11 @@ If you are using WISDEM or OpenFAST, currently neither model support structural 
 
 The thickness in the tower models are piecewise constant to reflect manufacturing with rolled steel plates stacked on top of one another. 
  Also, there is a discrete jump in the thickness from 15.000 to 15.001 m in the original tower design, but in the yaml and in OpenFAST/HAWC2, the "tower" body is modeled from 15m upwards. To prevent these models having a discrete jump in thickness in the bottom part of the tower, the properties at the base are changed slightly. Please see this [Issue](https://github.com/IEAWindTask37/IEA-15-240-RWT/issues/147) and [Pull Request](https://github.com/IEAWindTask37/IEA-15-240-RWT/pull/149) for more details.
+
+
+## Does the monopile diameter-to-thickness ratio seems unrealistic?
+
+The values of ~250 currently in the 15-MW design are a reflection of our design process that had to neglect fatigue loads (FLS) due to limitations in schedule and budget and focus on ultimate load cases (ULS) and modal analysis only.  The beam models and buckling checks used prefer large diameters with thin walls for stability and nailing a target natural frequency.  If FLS were included, we would expect to see lower D:t ratios.  We acknowledge that D:t ratios in the range of 80-160 are more realistic.  Should there be a major design revision to the 15-MW reference turbine, the monopile would be updated accordingly.
 
 
 ## Report errata
