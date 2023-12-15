@@ -153,7 +153,7 @@ The values of ~250 currently in the 15-MW design are a reflection of our design 
 
 Fixed-bottom [report](https://www.nrel.gov/docs/fy20osti/75698.pdf)
 - Table 1-1 has a space-character printed instead of decimal for "Design Tip Speed Ratio".  The correct values are 7.5 and 9.0.
-- Table 1-1 lists monopile parameters for the DTU 10 MW, which is an onshore turbine and thus does not have a monopile. The values for transition piece height, embedment depth, base diameter and monopile mass in the table are parameters from the IEA 10 Mw monopile.
+- Table 1-1 lists monopile parameters for the DTU 10 MW, which is an onshore turbine and thus does not have a monopile. The values for transition piece height, embedment depth, base diameter and monopile mass in the table are parameters from the IEA 10 MW monopile.
 - Figure 3-1b (Steady State Performance) shows a rated rotor thrust value of ~2,800 kN, but the correct value should be 2,483 kN as reflected in Table ES-2 (C_T Design = 0.799).
 - Figure 3-3 is non-dimensional and should not have the '[m]' included
 - Table 5-1 is inaccurate and updated in the tabular Excel documentation
