@@ -23,13 +23,15 @@
 - [Does the monopile diameter-to-thickness ratio seems unrealistic?](#does-the-monopile-diameter-to-thickness-ratio-seems-unrealistic)
 - [Report errata](#report-errata)
 
-## Is Bladed supported?
+<details>
+<summary><b><i>Is Bladed supported?</i></b></summary>
 
 The DNV team have created Bladed models of v1.0 and v1.1 of the fixed-bottom 15-MW reference turbine [here](https://renewableenergysoftwareportal.dnv.com/KnowledgeBase/Details?productID=1&knowledgeBaseID=212). There is also a model on the VolturnUS-S floating platform [here](https://renewableenergysoftwareportal.dnv.com/KnowledgeBase/Details?productID=1&knowledgeBaseID=257).
 
 The model was defined based on the IEA Task 37 report, as well as data from the OpenFAST and HAWC2 models. The ROSCO controller parameters were re-tuned to work with the Bladed model, and a compiled copy of the ROSCO 32-bit controller v2.3.0 is provided for convenience.
  
 The download package includes the Bladed model, a verification report, and instructions for use. 
+</details>
 
 ## Is OrcaFlex supported?
 
