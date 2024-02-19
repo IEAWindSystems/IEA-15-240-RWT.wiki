@@ -24,7 +24,7 @@
 - [Report errata](#report-errata)
 
 <details>
-<summary><b><i>Is Bladed supported?</i></b></summary>
+<summary>## Is Bladed supported?</summary>
 
 The DNV team have created Bladed models of v1.0 and v1.1 of the fixed-bottom 15-MW reference turbine [here](https://renewableenergysoftwareportal.dnv.com/KnowledgeBase/Details?productID=1&knowledgeBaseID=212). There is also a model on the VolturnUS-S floating platform [here](https://renewableenergysoftwareportal.dnv.com/KnowledgeBase/Details?productID=1&knowledgeBaseID=257).
 
