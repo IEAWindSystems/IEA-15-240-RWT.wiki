@@ -20,111 +20,99 @@ Also available is a [validation report](https://www.orcina.com/wp-content/upload
 
 
 <details>
-<summary><b><i>Is OrcaFlex supported?</i></b></summary>
-## Is fatigue accounted for?
+<summary><b><i>Is fatigue accounted for</i></b></summary>
 
 No detailed fatigue load analysis was performed in the report.  We also do not have plans or the resources to add that at this time.  As a conservative baseline, we expect the fatigue performance to be fair, but certainly not optimized, whether looking at the blades, tower, monopile, or other components.
 </details>
 
 <details>
-<summary><b><i>Is Bladed supported?</i></b></summary>
-## Have you considered uprating?
+<summary><b><i>Have you considered uprating?</i></b></summary>
 
 We do not have plans to uprate the turbine at this time.  We understand that having a single rotor design for both fixed-bottom and floating applications means it is likely suboptimal for both.  Reference turbines are meant to be a starting point for improvement, redesign, and the addition of new technologies.  We know the specific power is on the low side and the bigger blades lead to a heavy nacelle and require a larger substructure.  We were trying to be a little forward looking with our choice of 240m and 15 MW, expecting specific power to decrease over time for offshore machines.  If uprated, the drivetrain, generator, and bed plate would all have to be redesigned, as they were designed specifically for torque outputs of the current rotor.  The tower would likely need to be modified too as the maximum thrust and RNA mass change, but this would be more simple.
 </details>
 
 
 <details>
-<summary><b><i>Is Bladed supported?</i></b></summary>
-## Can the hub height be lowered?
+<summary><b><i>Can the hub height be lowered?</i></b></summary>
 
 With a rotor radius of 120m, the hub height of 150m was chosen to have a very conservative blade tip to wave clearance.  We do not think there would be any major technical issues with reducing the hub height by 10m. This could have some positive effects for floating applications.  However, we would not reduce it beyond 140m, otherwise it will approach some worst case extreme wave heights.
 </details>
 
 
 <details>
-<summary><b><i>Is Bladed supported?</i></b></summary>
-## Can I use BeamDyn?
+<summary><b><i>Can I use BeamDyn?</i></b></summary>
 
 The OpenFAST model files are configured to use ElastoDyn by default.  To use BeamDyn, set `DT = 0.0005` and `CompElast = 2` in the FST-file.
 </details>
 
 
 <details>
-<summary><b><i>Is Bladed supported?</i></b></summary>
-## Is a 10m diameter too aggressive?
+<summary><b><i>Is a 10m diameter too aggressive?</i></b></summary>
 
 Current "XL monopiles" coming out of European factories are at about 8-8.5m in diameter.  The IEA Wind 10-MW reference turbine uses a 9m diameter monopile.  We were trying to aim for technology level that is both reasonable and also 5+ years out.  That is a tough line to walk and ultimately a judgment call was made in setting the max OD for the monopile and tower to be 10m. 
 </details>
 
 
 <details>
-<summary><b><i>Is Bladed supported?</i></b></summary>
-## What is the precise rotor diameter?
+<summary><b><i>What is the precise rotor diameter?</i></b></summary>
 
 There was an inconsistency in the stated hub diameter in the original report, YAML-definition, and WISDEM files (7.94m) versus the hub diameter in the OpenFAST and HAWC2 files (3.0m).  This was due to a late design change to better accommodate the blade root chord/diameter size that did not fully propagate to all input files.  With the hub diameter at 7.94m and the blade unchanged at 117.15m in length (arc length measurement that includes the prebend), the precise rotor diameter is 242.24m.  This is also called out in [Issue #51](https://github.com/IEAWindTask37/IEA-15-240-RWT/issues/51).
 </details>
 
 
 <details>
-<summary><b><i>Is Bladed supported?</i></b></summary>
-## Is there additional soil or geotech data available?
+<summary><b><i>Is there additional soil or geotech data available?</i></b></summary>
 
 We have no additional geo-tech or soil information for the 15-MW reference monopile.  It is a reference turbine at a generic reference site, so there are no detailed p-y curves or other soil data.  If it helps, the intent was to design the 15-MW monopile for a generic site along the U.S. East Coast. Some users may have access to soil data from that region.
 </details>
 
 
 <details>
-<summary><b><i>Is Bladed supported?</i></b></summary>
-## I get a different blade mass value than the report?
+<summary><b><i>I get a different blade mass value than the report?</i></b></summary>
 
 The composite material properties that were used initially in the blade design were borrowed from the older NREL 5-MW Reference Wind Turbine description.  These have been updated with better estimates for modern blade production techniques in the wind turbine yaml-ontology file and also reflected in the sectional properties of the model input decks.  The biggest change is an increase in the carbon fiber density, resulting in heavier blades than the original report (65t vs 73t).  Ideally the blades would be re-optimized around these updated material properties, but that will have to wait until another time.
 </details>
 
 
 <details>
-<summary><b><i>Is Bladed supported?</i></b></summary>
-## I get a different rated thrust value than the report?
+<summary><b><i>I get a different rated thrust value than the report?</i></b></summary>
 
 In the monopile report, Figure 3-1b (Steady State Performance) shows a rated rotor thrust value of ~2,800 kN, but Table ES-2 states that the design C_T Design = 0.799, which corresponds to a rated rotor thrust of 2,483 kN.  Further simulation supported this lower value and is captured in the Excel tabular data.  The higher thrust value is considered a report error.
+
+Furthermore, the reference wind turbine definition has seen many bug fixes, as well as improvements to the underlying computational models, since the original report. We consider simulations using the latest model files to be "truth". We also can no longer recover some of the results shown in the report due to these changes.
 </details>
 
 
 <details>
-<summary><b><i>Is Bladed supported?</i></b></summary>
-## Where can I find detailed blade properties?
+<summary><b><i>Where can I find detailed blade properties?</i></b></summary>
 
 The detailed description of blade composite layer geometry, thicknesses, and material properties are in the “[Ontology](https://github.com/IEAWindTask37/IEA-15-240-RWT/tree/master/WT_Ontology)” files.  These files are compliant with our WindIO project.  The [documentation](https://windio.readthedocs.io/en/latest/) will be helpful to understanding coordinate reference systems along the curved blade.  If you are just interested in post-processed mass and elastic properties (6x6 matrices), then the tables in the [Excel "tabular" files](https://github.com/IEAWindTask37/IEA-15-240-RWT/tree/master/Documentation) will be the most helpful to you.  In these files, the y-axis points to the trailing edge and the x-axis points to the suction side. So, inertia/stiffness M/K_44 (xx) is edge motion, M/K_55 (yy) is flap motion, and M/K_66 (zz) is torsion.
 </details>
 
 
 <details>
-<summary><b><i>Is Bladed supported?</i></b></summary>
-## Are FEM or high-resolution CAD models of the blade available?
+<summary><b><i>Are FEM or high-resolution CAD models of the blade available?</i></b></summary>
 
 We have a couple of ongoing efforts to create models of the blade that can support high-fidelity analysis.  This includes Ansys FEM models and CAD models of sufficient quality for CFD analysis.  These efforts are starting up in late 2020 and will go through extensive testing before being made publicly available here.
 </details>
 
 
 <details>
-<summary><b><i>Is Bladed supported?</i></b></summary>
-## The Class I average velocity and the metocean average velocity in the report do not match?
+<summary><b><i>The Class I average velocity and the metocean average velocity in the report do not match?</i></b></summary>
 
 A Class I site average velocity is defined as 10m/s, but the report describes a generic U.S. East Coast offshore site with an average velocity of 8.65m/s.  Which velocity was used for the AEP and loads calculations?  The answer is that the 8.65m/s site was only described to find the significant wave height and period.  Otherwise, the standard Class IB conditions (10m/s average velocity, Weibull shape parameter of 2) were applied to the AEP calculation.  The DLC loads simulations parameterized the wind speeds.
 </details>
 
 
 <details>
-<summary><b><i>Is Bladed supported?</i></b></summary>
-## Why am I seeing floating tower resonance?
+<summary><b><i>Why am I seeing floating tower resonance?</i></b></summary>
 
 The tower designed for the UMaine Volturn-S semisubmersible reported a first natural frequency around 0.5Hz, which kept it safely away from rotor 3P excitation.  The set of modeling tools used to estimate that frequency and drive the tower design was found to have in error.  In simulation in both OpenFAST and HAWC2, the first natural frequency of the floating tower is closer to 0.4Hz, which leads to some resonance excitation from the blade 3P mode.  For now, this is a known issue.  Future design updates will address this shortcoming.
 </details>
 
 
 <details>
-<summary><b><i>Is Bladed supported?</i></b></summary>
-## Are the CFRP properties wrong?
+<summary><b><i>Are the CFRP properties wrong?</i></b></summary>
 
 The properties of the carbon fiber laminate adopted in the spar caps of the blades of the IEA15 RWT are unrealistic. The density of the laminate is too low, resulting in unrealistically low fiber volume and weight fractions, and low bill of material (BOM) costs. Also, modern blades do not adopt infused CFRP, rather prepreg or pultruded CFRP. The source of the error comes from Table 5 in this [report](https://energy.sandia.gov/wp-content/gallery/uploads/dlm_uploads/1418129.pdf). The error is also present in the BOM of the SNL 100 design in Table 27 of the [report](https://www.nrel.gov/docs/fy19osti/73585.pdf) about the blade cost model in WISDEM.
 New [CFRP props](https://github.com/NREL/BAR_Designs/blob/3a5a730a3ae965054e7f06549a8eb47caf6a728a/BAR_USC/BAR_USC.yaml#L818) specified within the Big Adaptive Rotor project will be adopted in the next RWT design. 
@@ -132,8 +120,7 @@ New [CFRP props](https://github.com/NREL/BAR_Designs/blob/3a5a730a3ae965054e7f06
 
 
 <details>
-<summary><b><i>Is Bladed supported?</i></b></summary>
-## What are the values of structural damping?
+<summary><b><i>What are the values of structural damping?</i></b></summary>
 
 There was some confusion/bug in the past about these values. For the tower, there is significant uncertainty about how to ascertain the true value as it is usually estimated experimentally.  We understand 0.32% to be a realistic number for towers, and that is the value used in the monopile model, but that value causes numerical instabilities for the floating model.  We therefore use 1.0% damping for the floating tower.
 
@@ -155,24 +142,21 @@ A journal paper describing aeroelastic studies on the IEA15 (and other turbines)
 
 
 <details>
-<summary><b><i>Is Bladed supported?</i></b></summary>
-## Is it me or do the nacelle mass properties seem inconsistent?
+<summary><b><i>Is it me or do the nacelle mass properties seem inconsistent?</i></b></summary>
 
 The original report and model files had a number of inconsistencies that were cleaned up and corrected in v1.1 (see the [Release Notes](https://github.com/IEAWindTask37/IEA-15-240-RWT/blob/master/ReleaseNotes.md)).  The model files always see the greatest use and testing and should be treated as the most trusted.  Second, the tabular documentation is auto-generated by WISDEM, but not necessarily updated with regularity.  At this point, we do not recommend using the original report data.  Note that the definition of what constitutes the "nacelle" differs from model to model.  For instance, OpenFAST considers components above the yaw drive whereas WISDEM includes the yaw system.
 </details>
 
 
 <details>
-<summary><b><i>Is Bladed supported?</i></b></summary>
-## Why do the simulated VolturnUS-S properties differ from the report?
+<summary><b><i>Why do the simulated VolturnUS-S properties differ from the report?</i></b></summary>
 
 If you are using WISDEM or OpenFAST, currently neither model support structural members with rectangular cross sections, which are found on the VolturnUS-S. Therefore, the models do not perfectly capture the original design intent.  If the geometry isn't the same as the original report, then the center of mass, displacement, and other properties will also be off.  The values used in the OpenFAST model for ballast are those necessary to obtain equilibrium with an imperfect geometry.  At the same time, the original design did not include details on the internal structure or scantling of the VolturnUS-S, so as we fill in that detail over time, some of the properties may eventually deviate from the published values.
 </details>
 
 
 <details>
-<summary><b><i>Is Bladed supported?</i></b></summary>
-## Why are the tower properties for the monopile model a little jumpy?
+<summary><b><i>Why are the tower properties for the monopile model a little jumpy?</i></b></summary>
 
 The thickness in the tower models are piecewise constant to reflect manufacturing with rolled steel plates stacked on top of one another. 
  Also, there is a discrete jump in the thickness from 15.000 to 15.001 m in the original tower design, but in the yaml and in OpenFAST/HAWC2, the "tower" body is modeled from 15m upwards. To prevent these models having a discrete jump in thickness in the bottom part of the tower, the properties at the base are changed slightly. Please see this [Issue](https://github.com/IEAWindTask37/IEA-15-240-RWT/issues/147) and [Pull Request](https://github.com/IEAWindTask37/IEA-15-240-RWT/pull/149) for more details.
@@ -180,8 +164,7 @@ The thickness in the tower models are piecewise constant to reflect manufacturin
 
 
 <details>
-<summary><b><i>Is Bladed supported?</i></b></summary>
-## Does the monopile diameter-to-thickness ratio seems unrealistic?
+<summary><b><i>Does the monopile diameter-to-thickness ratio seems unrealistic?</i></b></summary>
 
 The values of ~250 currently in the 15-MW design are a reflection of our design process that had to neglect fatigue loads (FLS) due to limitations in schedule and budget and focus on ultimate load cases (ULS) and modal analysis only.  The beam models and buckling checks used prefer large diameters with thin walls for stability and nailing a target natural frequency.  If FLS were included, we would expect to see lower D:t ratios.  We acknowledge that D:t ratios in the range of 80-160 are more realistic.  Should there be a major design revision to the 15-MW reference turbine, the monopile would be updated accordingly.
 </details>
