@@ -40,9 +40,9 @@ With a rotor radius of 120m, the hub height of 150m was chosen to have a very co
 
 
 <details>
-<summary><b><i>Can I use BeamDyn?</i></b></summary>
+<summary><b><i>Can I use BeamDyn? And why isn't blade mass matching?</i></b></summary>
 
-The OpenFAST model files are configured to use ElastoDyn by default.  To use BeamDyn, set `DT = 0.0005` and `CompElast = 2` in the FST-file.
+The OpenFAST model files are configured to use ElastoDyn by default.  To use BeamDyn, set `DT = 0.0005` and `CompElast = 2` in the FST-file. Note however that the original ElastoDyn blade files were generated using [WISDEM](https://github.com/WISDEM/WISDEM), whereas the BeamDyn files were generated at a subsequent stage using the numerical code [SONATA](https://github.com/ptrbortolotti/SONATA). This mismatch of tools and timeline has caused a mismatch in blade elastic properties. This is visible in the blade mass, which is equal to 68.5 t in ElastoDyn and equal to 66.9 t in BeamDyn. The stiffness and inertia matrices K and I are also different. A more rigorous approach has been followed in the design of the newer [22MW reference wind turbine](https://github.com/IEAWindTask37/IEA-22-280-RWT/tree/main).
 </details>
 
 
