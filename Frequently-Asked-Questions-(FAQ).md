@@ -122,7 +122,7 @@ New [CFRP props](https://github.com/NREL/BAR_Designs/blob/3a5a730a3ae965054e7f06
 <details>
 <summary><b><i>What are the values of structural damping?</i></b></summary>
 
-There was some confusion/bug in the past about these values. For the tower, there is significant uncertainty about how to ascertain the true value as it is usually estimated experimentally.  We understand 0.32% to be a realistic number for towers, and that is the value used in the monopile model, but that value causes numerical instabilities for the floating model.  We therefore use 1.0% damping for the floating tower.
+There was some confusion/bug in the past about these values. For the tower, there is significant uncertainty about how to ascertain the true value as it is usually estimated experimentally.  We understand 1% to be a realistic number for the isolated tower (ElastoDyn requires the input for the isolated tower).
 
 For the blades, the models on GitHub now use log-dec structural damping of 3% in flap and edge and 6.787 % in torsion. This leads to damping ratios of 0.48% in flap and edge, and 1% in torsion. Lab tests of much smaller blades and some industrial collaborations suggest that these values might be still a little high, but not crazy. Note that BeamDyn uses Rayleigh damping, which is computed like this:
 
