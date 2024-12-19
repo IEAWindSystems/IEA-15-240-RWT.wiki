@@ -84,6 +84,13 @@ Furthermore, the reference wind turbine definition has seen many bug fixes, as w
 
 
 <details>
+<summary><b><i>I get different performance than the Excel tabular data?</i></b></summary>
+
+The Rotor Performance tab in the Excel sheet is auto-generated from WISDEM, which uses idealized steady-state conditions and maximizes the power production at each velocity subject to constraints on min or max rpm, torque, etc.  There is no true controller involved and full aeroelastic coupling is not present.  So, if you simulate similar power curve performance tables in OpenFAST or HAWC2 or another time-domain code, you will arrive at different values for pitch, torque, power, thrust, etc.
+</details>
+
+
+<details>
 <summary><b><i>Where can I find detailed blade properties?</i></b></summary>
 
 The detailed description of blade composite layer geometry, thicknesses, and material properties are in the “[Ontology](https://github.com/IEAWindTask37/IEA-15-240-RWT/tree/master/WT_Ontology)” files.  These files are compliant with our WindIO project.  The [documentation](https://windio.readthedocs.io/en/latest/) will be helpful to understanding coordinate reference systems along the curved blade.  If you are just interested in post-processed mass and elastic properties (6x6 matrices), then the tables in the [Excel "tabular" files](https://github.com/IEAWindTask37/IEA-15-240-RWT/tree/master/Documentation) will be the most helpful to you.  In these files, the y-axis points to the trailing edge and the x-axis points to the suction side. So, inertia/stiffness M/K_44 (xx) is edge motion, M/K_55 (yy) is flap motion, and M/K_66 (zz) is torsion.
