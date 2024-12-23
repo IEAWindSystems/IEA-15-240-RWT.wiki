@@ -114,7 +114,7 @@ A Class I site average velocity is defined as 10m/s, but the report describes a 
 <details>
 <summary><b><i>Why am I seeing floating tower resonance?</i></b></summary>
 
-The tower designed for the UMaine Volturn-S semisubmersible reported a first natural frequency around 0.5Hz, which kept it safely away from rotor 3P excitation.  The set of modeling tools used to estimate that frequency and drive the tower design was found to have in error.  In simulation in both OpenFAST and HAWC2, the first natural frequency of the floating tower is closer to 0.4Hz, which leads to some resonance excitation from the blade 3P mode.  For now, this is a known issue.  Future design updates will address this shortcoming.
+The tower designed for the UMaine Volturn-S semisubmersible reported a first natural frequency around 0.5Hz, which kept it safely away from rotor 3P excitation.  The set of modeling tools used to estimate that frequency and drive the tower design was found to have an error.  In simulation, both OpenFAST and HAWC2 observed the first natural frequency of the floating tower closer to 0.4Hz, which led to some resonance excitation from the blade 3P mode.  This was addressed in the v1.1 update (see the [release notes](https://github.com/IEAWindTask37/IEA-15-240-RWT/blob/master/ReleaseNotes.md#v-11)).
 </details>
 
 
