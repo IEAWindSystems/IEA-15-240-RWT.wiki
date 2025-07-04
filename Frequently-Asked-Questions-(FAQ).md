@@ -20,6 +20,13 @@ Also available is a [validation report](https://www.orcina.com/wp-content/upload
 
 
 <details>
+<summary><b><i>Is SIMA supported?</i></b></summary>
+
+The SINTEF Ocean team have created a SIMA model of v1.1.7 of the 15-MW reference wind turbine and tower, available from [here](https://sintef.github.io/sima-examples-site/sima-examples/sima-4.8.html). The model has been validated against OpenFAST using BeamDyn and ElastoDyn, and the validation report is available from [here](https://sintef.github.io/sima-examples-site/sima-examples/_attachments/examples/SIMA_4.8/IEA15MWDocumentation.pdf).
+</details>
+
+
+<details>
 <summary><b><i>Is Flexcom supported?</i></b></summary>
  
 The Flexcom developers have built a numerical model of the 15-MW reference turbine, in standalone form supported by a tower only, and a floating version supported by the UMaine VolturnUS-S reference semi-submersible. Documentation for the model is available from the Flexcom website under [Example L04](https://flexcom.fea.solutions/l04---umaine-volturnus-s-iea15.html), which includes a [validation](https://flexcom.fea.solutions/turbine-performance-test.html) section examining the turbine’s aeroelastic response to steady wind cases and benchmarks Flexcom results against OpenFAST. The Flexcom model, including all the input files, and sample results in plot and Excel format, are [publicly available](https://downloads.fea.solutions/flexcom/PublicModels/Example%20L04%20-%20IEA%2015MW%20RWT.zip). Results database files are not included for size reasons, but these may easily be recreated if you have an active Flexcom licence. If you do not have access to a Flexcom licence, you may still examine the model and sample results by installing the Flexcom [demo](https://downloads.fea.solutions/flexcom/latestversion.html) version. New users may find it helpful to watch some introductory [tutorial videos](https://flexcom.fea.solutions/tutorial-videos.html) on Flexcom.
