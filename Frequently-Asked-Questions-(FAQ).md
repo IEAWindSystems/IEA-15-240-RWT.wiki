@@ -206,3 +206,4 @@ Fixed-bottom [report](https://www.nrel.gov/docs/fy20osti/75698.pdf)
 Floating [report](https://www.nrel.gov/docs/fy20osti/76773.pdf)
 - Table 4 entry (4,2) for (Roll,Sway) should be equal to entry (2,4) for (Sway,Roll) = 1.010E+08
 - On page 12, the density of salt water should be 1,025 kg/m^3, not 1,250 as written.
+- The tower for the floating variant was redesigned in v1.1 to address resonance issues in the original design.
