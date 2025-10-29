@@ -34,6 +34,13 @@ The Flexcom developers have built a numerical model of the 15-MW reference turbi
 
 
 <details>
+<summary><b><i>Is SLOW supported?</i></b></summary>
+
+The [sowento](https://www.sowento.com) team have created a [SLOW](https://www.sowento.com/sowento-slow/) model of the 15-MW reference wind turbine and tower based on the OpenFAST and OrcaFlex models. Email [sowento](mailto:contact@sowento.com) directly for access. 
+</details>
+
+
+<details>
 <summary><b><i>Is fatigue accounted for</i></b></summary>
 
 No detailed fatigue load analysis was performed in the report.  We also do not have plans or the resources to add that at this time.  As a conservative baseline, we expect the fatigue performance to be fair, but certainly not optimized, whether looking at the blades, tower, monopile, or other components.
