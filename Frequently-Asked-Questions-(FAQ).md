@@ -198,6 +198,12 @@ The values of ~250 currently in the 15-MW design are a reflection of our design 
 </details>
 
 
+<details>
+<summary><b><I>Why are my OpenFAST simulations unstable?</i></b></summary>
+
+Large wind turbines are known to exhibit thin stability margins (e.g., DOI 10.1088/1742-6596/2767/2/022018, among many other publications). Whether a virtual design like that of the IEA 15 MW reference wind turbine would be stable or unstable in the real world is an unanswered question. However, we know that the design in OpenFAST v4.2.1 is stable when modeled with the combination of BeamDyn and AeroDyn15 with flags DBEMT_Mod=3 (continuous-time Øye’s dynamic inflow model), UA_Mod=4 (4-states continuous-time Beddoes-Leishman unsteady airfoil aerodynamic model developed by Hansen, Gaunaa, and Madsen), and BEM_Mod=2 (local staggered polar grid coordinate system). Different combinations of these flags are known to produce unstable simulations. The instability is probably numerical, but at the moment we do not know for certain.
+</details>
+
 ## Report errata
 
 Fixed-bottom [report](https://www.nrel.gov/docs/fy20osti/75698.pdf)
